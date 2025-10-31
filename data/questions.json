@@ -1,0 +1,58 @@
+{"questions" : 
+    [
+        {
+            "id": 2000,
+            "question": 
+                { 
+                    "Mathematics":
+                        [
+                            {
+                                "id": 1,
+                                "text": "2 + 2 - 2 / 2",
+                                "options": ["2", "3", "4", "1"],
+                                "correct": "3"
+                            },
+                            {
+                                "id": 2,
+                                "text": "(40+4)/4 : what is dividend in this expression? ",
+                                "options": ["40", "4", "(40+4)", "44"],
+                                "correct": "(40+4)"
+                            }
+                        ],
+
+                    "English":
+                        [
+                            {
+                                "id": 1,
+                                "text": "What is the verb in the sentence 'Ade goes to School'",
+                                "options": ["Ade", "to", " School", "goes"],
+                                "correct": "goes"
+                            },
+                            {
+                                "id": 2,
+                                "text": "Identify the subject in the sentence 'Ade goes to School'",
+                                "options": ["goes", "Ade", " School", "to"],
+                                "correct": "Ade"
+                            }
+                        ]
+                }
+        },
+        {
+            "id": 2001,
+            "question":     [
+                {
+                    "id": 1,
+                    "text": "Capital of Osun State in Nigeria is ______",
+                    "options": ["Ikeja", "Ibadan", "Ede", "Osogbo"],
+                    "correct": "Osogbo"
+                },
+                {
+                    "id": 2,
+                    "text": "Capital of Oyo State in Nigeria is ______",
+                    "options": ["Ikeja", "Ibadan", "Ede", "Osogbo"],
+                    "correct": "Ibadan"
+                }
+            ]
+        }
+    ]
+}
